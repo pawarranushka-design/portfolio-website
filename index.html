@@ -17,6 +17,24 @@
     body.dark a { color: #8ab4f8; }
     @media (min-width: 600px) { .cards { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 900px) { body { padding: 32px; } }
+        /* cross-browser fixes */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    button {
+      -webkit-appearance: none;
+      appearance: none;
+      font-family: inherit;
+      font-size: 1rem;
+      background: #eee;
+      color: #222;
+      border: 1px solid #888;
+      border-radius: 6px;
+    }
+    /* flex is the fallback if grid is not supported */
+    .cards { display: flex; flex-wrap: wrap; }
+    .card { flex: 1 1 250px; }
+    @supports (display: grid) {
+      .cards { display: grid; }
+    }
   </style>
   <script src="js/script.js" defer></script>
 </head>
