@@ -6,44 +6,74 @@
   <meta name="description" content="Anushka's portfolio website">
   <title>Anushka | Portfolio</title>
   <link rel="icon" href="data:,">
-  <style> body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 16px;
-  background: #ffffff;
-  color: #222222;
-  line-height: 1.6;
-}
-main { max-width: 600px; margin: 0 auto; }
-nav a { margin-right: 16px; }
-button { padding: 8px 16px; margin-top: 12px; cursor: pointer; }
-body.dark { background: #121212; color: #eeeeee; }
-body.dark a { color: #8ab4f8; } </style>
-
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 16px; background: #fff; color: #222; line-height: 1.6; }
+    main { max-width: 900px; margin: 0 auto; }
+    nav a { display: inline-block; margin-right: 16px; }
+    button { padding: 8px 16px; margin-top: 12px; cursor: pointer; }
+    .cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .card { border: 1px solid #999; border-radius: 8px; padding: 16px; }
+    body.dark { background: #121212; color: #eee; }
+    body.dark a { color: #8ab4f8; }
+    @media (min-width: 600px) { .cards { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { body { padding: 32px; } }
+  </style>
+  <script src="js/script.js" defer></script>
 </head>
 <body>
   <main>
-    <h1>My Portfolio</h1>
+    <h1>Anushka's Portfolio</h1>
     <nav>
       <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
     <button type="button" id="theme">Dark mode</button>
 
     <section id="about">
-      <h2>About Me</h2>
-      <p>Hi, I am Anushka.</p>
+      <h2>About</h2>
+      <p>Hi, I am Anushka. I am a student learning web development.</p>
     </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+
     <section id="projects">
       <h2>Projects</h2>
-      <p><a href="modules-app/">My projects app</a></p>
+      <div class="cards">
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>A responsive website with dark mode, made with HTML, CSS and JavaScript.</p>
+          <a href="https://github.com/pawarranushka-design/portfolio-website">View code</a>
+        </div>
+        <div class="card">
+          <h3>Projects App</h3>
+          <p>A small app that shows a list of projects using ES6 modules.</p>
+          <a href="modules-app/">Open app</a>
+        </div>
+      </div>
     </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p>Bosscoder School of Technology</p>
+      <p>[Course name], [Start year - End year]</p>
+    </section>
+
     <section id="contact">
       <h2>Contact</h2>
-      <p><a href="https://github.com/pawarranushka-design">My GitHub</a></p>
+      <p>Email: <a href="mailto:pawar.anushka@gmail.com">pawar.anushka@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/pawarranushka-design">pawarranushka-design</a></p>
     </section>
   </main>
-  <script src="js/script.js" defer></script>
 </body>
 </html>
