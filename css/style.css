@@ -6,8 +6,8 @@ body {
   color: #222222;
   line-height: 1.6;
 }
-
-main {
-  max-width: 600px;
-  margin: 0 auto;
-}
+main { max-width: 600px; margin: 0 auto; }
+nav a { margin-right: 16px; }
+button { padding: 8px 16px; margin-top: 12px; cursor: pointer; }
+body.dark { background: #121212; color: #eeeeee; }
+body.dark a { color: #8ab4f8; }

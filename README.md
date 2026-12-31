@@ -1,17 +1,18 @@
 # My Portfolio
 
-## Description
-A simple portfolio website made to practise web development, Git and GitHub.
+A personal portfolio website.
 
 ## Features
-- Portfolio heading
-- About Me section
+- Navigation links
+- Dark mode button
+- Projects app made with ES6 modules
 
 ## Technologies Used
-- HTML
-- Git and GitHub
+HTML, CSS, JavaScript
 
-## Setup Instructions
-1. Clone the repository: `git clone https://github.com/pawarranushka-design/portfolio-website.git`
-2. Open the folder: `cd portfolio-website`
-3. Open `index.html` in any browser.
+## Setup
+1. Clone the repository.
+2. Open `index.html` in a browser.
+3. The projects app needs a local server or GitHub Pages.
+
+Live site: https://pawarranushka-design.github.io/portfolio-website/
