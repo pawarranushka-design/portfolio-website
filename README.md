@@ -6,6 +6,10 @@ A personal portfolio website.
 - Navigation links
 - Dark mode button
 - Projects app made with ES6 modules
+- Project cards made with JavaScript
+- Dark mode that is saved
+- Mobile menu
+- Contact form validation
 
 ## Technologies Used
 HTML, CSS, JavaScript
